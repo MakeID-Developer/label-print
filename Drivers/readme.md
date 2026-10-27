@@ -1,0 +1,1 @@
+# This is the printer driver. If you use third-party software for printing, you can download the driver from here to proceed with printing
