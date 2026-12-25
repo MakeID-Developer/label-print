@@ -13,7 +13,7 @@ and how to connect to the MakeID label printer for printing by calling the API v
 
 # Support printer models
 
- **All MakeID Printers**
+<span style="color: red;">All MakeID Printers</span>
 
 # Connect us
 If you encounter any problems, please contact us via this email: soft_developer@makeid.com
